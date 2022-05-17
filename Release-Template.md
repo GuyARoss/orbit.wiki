@@ -17,6 +17,7 @@ Required sign-offs during the release of orbit.
 ### Documentation
 - [ ] the website has been updated with the latest API documentation.
 - [ ] the website has been updated with the latest release version. 
+- [ ] `./scripts/finalize-docs.py` has run successfully. 
 
 ### Source Control
 - [ ] the changelog has been updated with the latest release.
